@@ -1,0 +1,5 @@
+campus_search
+student_tests
+*.exe
+*.o
+.vscode/
